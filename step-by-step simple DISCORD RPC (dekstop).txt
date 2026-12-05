@@ -1,0 +1,44 @@
+step-by-step simple DISCORD RPC (dekstop)
+=====================================
+bahan:
+1. folder discord RPC
+2. run "cmd" / "cmd.exe"
+3. Install library "npm install @xhayper/discord-rpc"
+4. copas rpc.js hasil extrak ke folder yang anda buat
+5. copas start-rpc.bat
+6. copas start-rpc.vbs
+
+Cara Kerja:
+1. jalankan atau buka "discord dekstop"
+2. masuk ke "https://discord.com/developers/applications"
+3. "new application" atau pakai yang sudah ada
+4. di "general information" cari "Application ID" dan tap copy
+5. Buatkan folder "Discord RPC" di folder dimana tidak memerlukan izin adminisator
+6. di bagian (D:\discord-rpc) misalkan ketik "cmd" / "cmd.exe"
+7. saat commands prompt atau cmd terbuka di folder tadi copas "npm install @xhayper/discord-rpc" dan tunggu sampai proses selesai maka di folder anda akan terinstal seperti "package.json", "package-lock.json", "node-modules"
+8. copas "rpc.js" dan sejajarkan dengan "package.json" bukan di masukan ke folder
+replace "APPLICATION_ID_KAMU" dengan application ID yang anda copas tadi
+9. di commands prompt atau cmd ketik "node rpc.js" maka akan muncul "✅ RPC aktif" dan lihat di discord profile anda maka akan muncul rpc-nya. jika muncul berarti bisa
+
+Supaya aktif otomatis saat PC menyala
+10. copas "start-rpc.bat" dan sejajarkan dengan "rpc.js" bukan di masukan ke folder
+	Jeda 15 detik memberi waktu Discord untuk terbuka lebih dulu. Ganti "D:\discord-rpc" kalau foldermu di lokasi lain.
+11. Taruh di folder Startup Windows:
+	- Tekan Win + R, ketik "shell:startup", lalu Enter.
+	- Salin shortcut start-rpc.bat ke folder yang terbuka.
+	- atau buka folder tempat kamu membuat "discord rpc" dan klik kanan "start-rpc.bat" ➜ send to dekstop (create shortcut) lalu pindahkan shortcut itu kedalam "Startup Windows" kalau udah tutup "cmd"nya
+12.	copas "start-rpc.vbs" dan sejajarkan dengan "rpc.js" bukan di masukan ke folder
+	Ganti "D:\discord-rpc" kalau foldermu di lokasi lain.
+13.	Taruh di folder Startup Windows:
+	- Tekan Win + R, ketik "shell:startup", lalu Enter.
+	- Salin shortcut start-rpc.vbs ke folder yang terbuka.
+	- atau buka folder tempat kamu membuat "discord rpc" dan klik kanan "start-rpc.vbs" ➜ send to dekstop (create shortcut) lalu pindahkan shortcut itu kedalam "Startup Windows" kalau udah tutup "cmd"nya
+	- replace start-rpc.bat dengan start-rpc.vbs
+	- kalau sudah klik 2x start-rpc.vbs dan discord rpc muncul di profil anda
+	- atau restart pc anda dan lihat apakah dicord rpc muncul di discord dekstop anda
+
+catatan:
+setiap kali Windows menyala dan kamu login, RPC jalan sendiri. Pastikan Discord juga diatur auto-start: User Settings, activity privacy, share my activity hidupkan.
+
+
+sekian dan trimagaji

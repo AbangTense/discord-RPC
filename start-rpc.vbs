@@ -1,0 +1,1 @@
+CreateObject("Wscript.Shell").Run """D:\Downloads\dicord RPC\start-rpc.bat""", 0, False

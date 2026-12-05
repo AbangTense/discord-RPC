@@ -26,14 +26,16 @@
    npm install @xhayper/discord-rpc
    ```
    Di dalam folder akan muncul `package.json`, `package-lock.json`, dan `node_modules`.
-8. Salin `rpc.js` ke folder `discord-rpc`, sejajar dengan `package.json`.
-9. Buka `rpc.js` dengan Notepad, ganti `APPLICATION_ID_KAMU` dengan Application ID Anda, lalu simpan.
-10. Di Command Prompt, jalankan perintah berikut:
+8. Salin `rpc.js`, `start-rpc.bat`, dan `start-rpc.vbs`, dan pindahkan ke folder `discord-rpc`, sejajar dengan `package.json`.
+9. Buka `rpc.js` dan edit ganti `APPLICATION_ID_KAMU` dengan Application ID Anda, lalu simpan.
+10. Buka `start-rpc.bat` dan edit lokasi penyimpanan discord RPC
+11. Buka `start-rpc.vbs` dan edit lokasi penyimpanan discord RPC
+12. Di Command Prompt, jalankan perintah berikut:
     ```
     node rpc.js
     ```
-11. Jika muncul tulisan `✅ RPC aktif`, periksa profil Discord Anda. Jika RPC tampil, berarti Anda berhasil.
-12. Tekan **Ctrl + C** untuk menghentikan RPC, lalu tutup Command Prompt.
+13. Jika muncul tulisan `✅ RPC aktif`, periksa profil Discord Anda. Jika RPC tampil, berarti Anda berhasil.
+14. Tekan **Ctrl + C** untuk menghentikan RPC, lalu tutup Command Prompt.
 
 ---
 

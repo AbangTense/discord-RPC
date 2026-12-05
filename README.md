@@ -1,4 +1,4 @@
-Langkah Mudah Membuat Discord RPC (Desktop)
+## Langkah Mudah Membuat Discord RPC (Desktop)
 
 Bahan
 1. Discord Desktop

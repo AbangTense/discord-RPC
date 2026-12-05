@@ -4,7 +4,7 @@
 
 1. Discord Desktop
 2. Node.js (diperlukan untuk menjalankan perintah `npm` dan `node`)
-3. Berkas `rpc.js`, `start-rpc.bat`, dan `start-rpc.vbs` hasil ekstrak
+3. Extrak discord-RPC.zip ini dan ambil Berkas `rpc.js`, `start-rpc.bat`, dan `start-rpc.vbs` hasil ekstrak
 
 ---
 

@@ -55,4 +55,4 @@
 - Jeda 15 detik pada skrip memberikan waktu bagi Discord untuk terbuka terlebih dahulu.
 - Cukup letakkan pintasan `start-rpc.vbs` di folder Startup. Pintasan `start-rpc.bat` tidak perlu dimasukkan agar RPC tidak berjalan dua kali.
 
-Sekian dan terima kasih.
+Sekian dan terima gaji.
